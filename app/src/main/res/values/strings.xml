@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Pokemon</string>
+
+    <string name="completed">Pokemon are caught!</string>
+    <string name="failed">Several Pokemon managed to escape</string>
+    <string name="loading">Catching Pokemon</string>
+
+    <string name="sort_by">Sort by</string>
+    <string name="sorted_by">Sorted by</string>
+    <string name="filter_by_type">Filter by type</string>
+
+    <!--Sort types-->
+    <string name="number">Number</string>
+    <string name="name">Name</string>
+    <string name="hp">Hp</string>
+    <string name="attack">Attack</string>
+    <string name="defence">Defence</string>
+
+    <!--Pokemon types-->
+    <string name="bug">Bug</string>
+    <string name="dark">Dark</string>
+    <string name="dragon">Dragon</string>
+    <string name="electric">Electric</string>
+    <string name="fairy">Fairy</string>
+    <string name="fighting">Fighting</string>
+    <string name="fire">Fire</string>
+    <string name="flying">Flying</string>
+    <string name="ghost">Ghost</string>
+    <string name="grass">Grass</string>
+    <string name="ground">Ground</string>
+    <string name="ice">Ice</string>
+    <string name="normal">Normal</string>
+    <string name="poison">Poison</string>
+    <string name="psychic">Psychic</string>
+    <string name="rock">Rock</string>
+    <string name="steel">Steel</string>
+    <string name="water">Water</string>
+</resources>
